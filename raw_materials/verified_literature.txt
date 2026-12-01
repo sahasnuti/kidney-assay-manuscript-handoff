@@ -1,0 +1,9 @@
+# Verified sources and the claims they support
+
+- Rajdl D, Fait Dvořáková L, Bršlicová K, Kukrálová S, Prokop P. Pilsen simultaneous creatinine and cystatin C measurements. Mendeley Data, V2, 2026. DOI 10.17632/6dsfdsjcf9.2. Source for cohort, assays, variables and licensing.
+- Inker LA et al. New Creatinine- and Cystatin C-Based Equations to Estimate GFR without Race. N Engl J Med. 2021. DOI 10.1056/NEJMoa2102953. Formula source. Also see NIDDK adult eGFR equations: https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults.
+- A Reflex Protocol for Creatinine Testing Reduces Costs and Maintains Patient Safety. Lab Medicine. 2019. DOI 10.1093/labmed/lmy062. Source for the outpatient numeric recheck band and its population restrictions; do not transplant that paper's cost or safety claims to this study.
+- Impact of creatinine measurement methods on eGFR and GFR category assignment. J Crit Care Med. 2026. DOI 10.62838/jccm-2026-0007. Prior evidence of assay-dependent category changes.
+- KDIGO 2024 CKD guideline. https://kdigo.org/guidelines/ckd-evaluation-and-management/. Clinical context for eGFR, chronicity, and use of filtration markers.
+
+Scholar Sidekick matched the three journal identifiers in the completed study and reported no retraction flags. The research used Consensus for focused discovery. The study did not use Perplexity.

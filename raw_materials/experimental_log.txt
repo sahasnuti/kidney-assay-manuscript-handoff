@@ -1,0 +1,41 @@
+# Verified experimental log
+
+## Source, cohort and checks
+- Public Mendeley Data version 2, Rajdl et al., DOI 10.17632/6dsfdsjcf9.2, CC BY 4.0, University Hospital Pilsen. Samples collected August–September 2024. The data contain same-draw Jaffé creatinine, enzymatic creatinine and cystatin C measured on a Roche Cobas 8000 c702.
+- Of 3,047 draws from 1,194 adults, four were excluded for invalid or incomplete positive lab inputs. The eligible set consists of 3,043 draws from 1,192 patients.
+- Same 2021 CKD-EPI creatinine-only equation under each creatinine measurement, then the same 2021 combined creatinine–cystatin C equation under each measurement. Hold age, recorded sex and cystatin C constant. Convert creatinine from micromol/L to mg/dL by dividing by 88.4. Threshold classification uses unrounded values.
+- Primary endpoint: difference in the proportion for which the two assays fall on opposite sides of eGFR 60, combined minus creatinine-only. 4,000 fixed-seed patient-cluster bootstrap resamples. Secondary thresholds: 45, 30 and 15.
+- Exploratory reflex analysis: Jaffé eGFR selects whether to recheck with enzymatic creatinine. The source study's 55–65 band was applied without its outpatient selection and exclusions, using this hospital/emergency cohort. Fitted bands used integer extensions up to 20 below/above 60 and minimized rechecks among bands that captured at least 90% of disagreements in training. Separate symmetric and unrestricted searches. Hash split: 834 training patients (2,064 draws) and 358 held-out patients (979 draws). Capture intervals use patient-cluster bootstrap conditional on the chosen rule.
+- Source checksum, unique patient/draw keys, train/test separation and independent equation branches were checked. Input details and dated analysis plan are in supporting_materials/ANALYSIS_PROTOCOL.md. Reproduction is independently available through the prior study archive.
+
+## Results
+
+Primary: 108/3,043 (3.55%) disagreements for creatinine-only and 58/3,043 (1.91%) for combined. Paired difference, combined minus creatinine-only, −1.64 percentage points (95% CI −2.54 to −0.78). Of the initial 108 disagreements, 102 resolved and six persisted. A different 52 draws disagreed only with the combined equation. Mean absolute gap 4.24 vs 1.86 mL/min/1.73 m². Patient-equal-weighted difference −2.36 percentage points. The added first-draw sensitivity check found 51 vs 19 in 1,191 eligible first draws.
+
+At secondary thresholds 45, 30 and 15, respective creatinine-only vs combined disagreement counts were 66 vs 30, 36 vs 26 and 14 vs 5. Figure 1 uses the primary threshold only.
+
+Held-out reflex analysis: 34 creatinine-only disagreements in 979 draws.
+- 55–65 benchmark: 68 additional tests (6.9%), 20/34 captured (58.8%; 95% CI 43.2–76.5%), 14 missed.
+- 53–71 asymmetric: 130 additional tests (13.3%), 30/34 captured (88.2%; 95% CI 76.7–97.2%), four missed. This did not reach the 90% training target on held-out patients. Relative to the benchmark, 62 additional rechecks captured 10 more disagreements.
+- 49–71 symmetric: 157 additional tests (16.0%), 32/34 captured (94.1%; 95% CI 84.6–100.0%), two missed.
+- These describe the recheck counts that would be triggered in a retrospective simulation with paired results. There are no measured effects on patient outcomes, workflow costs, or diagnostic accuracy.
+
+## Boundaries and citation controls
+
+Use the five sources in verified_literature.txt as the bibliography baseline. Verification artifacts and source links are in supporting_materials. If the system proposes other sources, mark them for human verification. Both creatinine assays are routine measurements. Measured GFR, a reference-method creatinine measurement, clinical treatment outcomes and measured creatine concentrations are absent. Do not infer CKD diagnosis, clinical benefit, creatine conversion, or a recommended deployable rule. No external cohort was tested. Check all manuscript numbers against results.json. Keep aggregate source tables and supplied figure fixed. Use an anonymized working author line until authorship is confirmed. Do not invent an ethics approval or exemption.
+
+## Draft format
+
+Follow journal_guidelines.txt and writing_constraints.txt. Include a plain-language summary and explicit placeholders where human confirmation is required. Figure and table paths appear in the manifests. Do not include a claim of journal readiness.
+
+# Verified sources and the claims they support
+
+- Rajdl D, Fait Dvořáková L, Bršlicová K, Kukrálová S, Prokop P. Pilsen simultaneous creatinine and cystatin C measurements. Mendeley Data, V2, 2026. DOI 10.17632/6dsfdsjcf9.2. Source for cohort, assays, variables and licensing.
+- Inker LA et al. New Creatinine- and Cystatin C-Based Equations to Estimate GFR without Race. N Engl J Med. 2021. DOI 10.1056/NEJMoa2102953. Formula source. Also see NIDDK adult eGFR equations: https://www.niddk.nih.gov/research-funding/research-programs/kidney-clinical-research-epidemiology/laboratory/glomerular-filtration-rate-equations/adults.
+- A Reflex Protocol for Creatinine Testing Reduces Costs and Maintains Patient Safety. Lab Medicine. 2019. DOI 10.1093/labmed/lmy062. Source for the outpatient numeric recheck band and its population restrictions; do not transplant that paper's cost or safety claims to this study.
+- Impact of creatinine measurement methods on eGFR and GFR category assignment. J Crit Care Med. 2026. DOI 10.62838/jccm-2026-0007. Prior evidence of assay-dependent category changes.
+- KDIGO 2024 CKD guideline. https://kdigo.org/guidelines/ckd-evaluation-and-management/. Clinical context for eGFR, chronicity, and use of filtration markers.
+
+Scholar Sidekick matched the three journal identifiers in the completed study and reported no retraction flags. The research used Consensus for focused discovery. The study did not use Perplexity.
+
+Exploratory threshold decomposition: Of 52 newly disagreeing draws, the assay gap shrank in all 52. The median gap decreased from 6.82 to 2.89 and the median distance from midpoint to threshold from 17.76 to 0.59 mL/min/1.73 m².

@@ -1,0 +1,3 @@
+# Writing constraints
+
+Use precise epidemiologic and laboratory terms and the study's defined estimands. Avoid causal or clinical-action language. Report sample counts and confidence intervals without inventing p-values. Use the supplied figure and numerical tables without altering them. Keep exploratory holdout tuning distinct from external validation. Do not list an AI system as author. Disclose AI-assisted discovery, analysis, code, documentation and draft generation if a draft is actually produced. Leave unverified declarations as human-review placeholders.

@@ -1,0 +1,2 @@
+# Clinical methods draft
+Use the supplied template and structured abstract. Follow the experimental log for exact estimates and limitations. Use the source DOI for the dataset and preserve supplied images. Use an exploratory framing with human-review placeholders. Do not infer accuracy, patient outcomes, or creatine-specific effects. In the manuscript, cite an independent reference only if verified by a human.

@@ -1,0 +1,2 @@
+# After manuscript generation
+Cross-check all estimates and counts against the aggregate source files. Confirm Figure 1 shows the six shared disagreements in both bars. Verify that the abstract distinguishes eGFR agreement from diagnostic accuracy. Reject invented citations, journal decisions, measured GFR, clinical outcomes, costs or creatine concentrations. Confirm the generated manuscript retains ethics and authorship placeholders. Check the PDF and the bibliography before sharing.

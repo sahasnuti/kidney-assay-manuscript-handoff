@@ -1,0 +1,7 @@
+# Kidney-function threshold stability across creatinine assays
+
+Write an exploratory clinical laboratory methods manuscript from the supplied evidence. Research question: when the same blood draw has both Jaffé and enzymatic creatinine measurements, does adding the same measured cystatin C change how often the eGFR estimates fall on opposite sides of 60 mL/min/1.73 m²?
+
+The principal contribution is the combination of net disagreement reduction and disagreement turnover. The two equations disagreed across assays in different sets of draws. The secondary question estimates the workload and capture tradeoff for optional enzymatic retesting under three eGFR bands, evaluated in patients who were held out of rule selection.
+
+The analysis is retrospective and single-site. This is an exploratory draft for human review. Follow the scope and citation constraints in the experimental log. Do not propose deployment or infer accuracy against measured GFR.

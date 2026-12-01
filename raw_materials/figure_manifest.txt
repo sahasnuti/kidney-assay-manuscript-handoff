@@ -1,0 +1,1 @@
+Figure 1: figures/threshold_disagreement.png. Counts and overlap at eGFR 60. Bars contain 102 and 52 disagreements unique to their respective equations, plus the six shared disagreements shown in each bar. Denominator 3,043 draws. Source: results.json thresholds[0] and threshold_results.csv. Do not redraw or add statistical annotations from inference.

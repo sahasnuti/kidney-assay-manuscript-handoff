@@ -1,0 +1,7 @@
+# Claim ledger
+
+Supported: observed paired classifications disagreed less often at 60 under the combined equation in the eligible draws. Only six samples disagreed both ways. The held-out hospital sample shows a larger recheck burden with wider bands and more observed disagreements captured.
+
+Hypothesis for later work: this paired instability may matter for clinical workflows near decision thresholds. A multi-site validation with an independent comparator and predeclared impact criteria would be needed.
+
+Unsupported by these data: test accuracy versus measured GFR; proof of which assay was right; patient reclassification outcomes, harms or benefits; costs; in vivo creatine or creatine-to-creatinine conversion; chronic kidney disease diagnosis; a deployable testing policy; external generalizability. Never equate specimens with unique patients.

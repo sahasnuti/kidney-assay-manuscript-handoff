@@ -1,0 +1,3 @@
+Table 1: source_numbers/threshold_results.csv. Paired disagreement counts at 60, 45, 30 and 15. Threshold 60 is primary.
+Table 2: source_numbers/retest_results.csv. Held-out retest workload and disagreement capture.
+Exact numerical output: source_numbers/results.json. All tables refer to draws unless patients are explicitly identified.
